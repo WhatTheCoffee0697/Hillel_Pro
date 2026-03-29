@@ -1,3 +1,5 @@
+// https://regex101.com - гарний сайт для читання і створення регулярних виразів, користувалась ним
+
 const brands = "Volkswagen Volvo Lexus Nissan Subaru Renault Peugeot Citroen Mercedes Benz Ford Honda Jeep Mini Suzuki Infiniti";
 
 const regex = /\b[^aA\s]{6,}\b/g;
